@@ -1,0 +1,76 @@
+body {
+margin:0;
+font-family:Arial;
+background:#fff;
+color:#111;
+}
+
+.hero {
+display:flex;
+height:100vh;
+align-items:center;
+padding:50px;
+}
+
+.hero-text h1 {
+font-size:60px;
+}
+
+.hero-text h2 {
+color:crimson;
+}
+
+.btn {
+background:crimson;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+}
+
+.hero-img img {
+width:300px;
+}
+
+.about {
+padding:100px;
+background:#ffe4e6;
+text-align:center;
+}
+
+.feature {
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.big-text {
+font-size:80px;
+color:crimson;
+}
+
+.projects {
+padding:100px;
+}
+
+.project img {
+width:250px;
+margin:10px;
+transition:0.3s;
+}
+
+.project:hover img {
+transform:scale(1.08);
+}
+
+.contact {
+padding:100px;
+background:#111;
+color:white;
+text-align:center;
+}
+
+.project, .about p, .contact {
+opacity:0;
+transform:translateY(50px);
+}
